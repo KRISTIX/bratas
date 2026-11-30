@@ -107,6 +107,13 @@ export type Dictionary = {
     hoursShort: string;
     mapTitle: string;
     mapOpen: string;
+    formName: string;
+    formEmail: string;
+    formPhone: string;
+    formMessage: string;
+    formSubmit: string;
+    formSuccess: string;
+    formError: string;
   };
   footer: {
     rights: string;

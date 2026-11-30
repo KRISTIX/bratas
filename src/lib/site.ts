@@ -6,7 +6,7 @@ export const contactEmail = "info@bratas.eu";
 export const contactEmailHref = "mailto:info@bratas.eu";
 export const catalogUrl = "https://rrr.lt/pardavejas/bratas";
 export const ovokoUrl = "https://www.ovoko.com/";
-export const wholesaleEmail = "test@boostery.io";
+export const wholesaleEmail = "wholesale@bratas.eu";
 
 /** Hero photograph (warehouse bumper aisle). */
 export const heroImage = "/photos/hero-aisle.jpg";

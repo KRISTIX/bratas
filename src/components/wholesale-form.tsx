@@ -16,6 +16,7 @@ const fieldClass =
   "mt-2 w-full rounded-xl border border-line bg-white px-4 py-3 text-base outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/20";
 
 export function WholesaleForm({
+  locale,
   volumeLabel,
   volumeOptions,
   partsLabel,
@@ -31,6 +32,7 @@ export function WholesaleForm({
   errorMessage,
   mailtoLabel,
 }: {
+  locale: string;
   volumeLabel: string;
   volumeOptions: VolumeOption[];
   partsLabel: string;
@@ -118,27 +120,25 @@ export function WholesaleForm({
       .map((id) => partOptions.find((p) => p.id === id)?.name ?? id)
       .join(", ");
 
-    const payload = new FormData();
-    payload.set("_subject", `Wholesale application — ${company || name}`);
-    payload.set("_template", "table");
-    payload.set("_captcha", "false");
-    payload.set("_replyto", email);
-    payload.set("Name", name);
-    payload.set("Company", company || "—");
-    payload.set("Email", email);
-    payload.set("Phone", phone || "—");
-    payload.set("Parts per month", volume);
-    payload.set("Part kinds", partNames);
-    if (message) payload.set("Message", message);
-
     setStatus("submitting");
     setError(null);
 
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${wholesaleEmail}`, {
+      const response = await fetch("/api/inquiry", {
         method: "POST",
-        body: payload,
-        headers: { Accept: "application/json" },
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          kind: "wholesale",
+          locale,
+          name,
+          company,
+          email,
+          phone,
+          volume,
+          parts: partNames.split(", ").filter(Boolean),
+          message,
+          website: String(data.get("website") ?? ""),
+        }),
       });
       if (!response.ok) throw new Error("submit failed");
       setStatus("sent");
@@ -185,6 +185,13 @@ export function WholesaleForm({
 
   return (
     <form onSubmit={onSubmit} className="flex flex-col gap-5">
+      <input
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        className="absolute -left-[9999px] h-0 w-0"
+        aria-hidden
+      />
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block">
           <span className={labelClass}>{nameLabel}</span>

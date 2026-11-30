@@ -186,6 +186,13 @@ export const en: Dictionary = {
     hoursShort: "Mon–Fri, 07:00–16:00 (EET/EEST)",
     mapTitle: "UAB Bratas on the map",
     mapOpen: "Open in Google Maps",
+    formName: "NAME",
+    formEmail: "EMAIL",
+    formPhone: "PHONE",
+    formMessage: "MESSAGE",
+    formSubmit: "Send message",
+    formSuccess: "Message received. Thank you — we will be in touch.",
+    formError: "Sending failed. Please try again or email info@bratas.eu.",
   },
   footer: {
     rights: "© 2026 UAB Bratas",
@@ -205,11 +212,11 @@ export const en: Dictionary = {
       },
       {
         heading: "What this site does",
-        body: "This site presents the company, warehouse location, a wholesale application form, and links to catalogues on RRR.lt, Ovoko and eBay. It has no checkout, accounts, or advertising trackers.",
+        body: "This site presents the company, warehouse location, a contact form, a wholesale application form, and links to catalogues on RRR.lt, Ovoko and eBay. It has no checkout, accounts, or advertising trackers.",
       },
       {
         heading: "Data we process",
-        body: "The hosting provider (Vercel) processes technical logs such as IP address, browser type, and requested URL for delivery and security. Wholesale applications are submitted via FormSubmit.co and then delivered by email so we can reply. No analytics cookies or advertising pixels are used.",
+        body: "The hosting provider (Vercel) processes technical logs such as IP address, browser type, and requested URL for delivery and security. Contact messages and wholesale applications are emailed from this site so we can reply. No analytics cookies or advertising pixels are used.",
       },
       {
         heading: "Map (Google Maps)",
@@ -221,7 +228,7 @@ export const en: Dictionary = {
       },
       {
         heading: "Legal basis and retention",
-        body: "Hosting logs are processed for legitimate interests in operating and securing the website. Wholesale applications are processed to take steps toward a contract or for the legitimate interest of answering enquiries, and kept only as long as needed to reply and meet legal duties.",
+        body: "Hosting logs are processed for legitimate interests in operating and securing the website. Contact messages and wholesale applications are processed to take steps toward a contract or for the legitimate interest of answering enquiries, and kept only as long as needed to reply and meet legal duties.",
       },
       {
         heading: "Your rights",

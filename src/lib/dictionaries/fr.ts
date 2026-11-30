@@ -188,6 +188,13 @@ export const fr: Dictionary = {
     hoursShort: "Lun–Ven, 07:00–16:00 (EET/EEST)",
     mapTitle: "UAB Bratas sur la carte",
     mapOpen: "Ouvrir dans Google Maps",
+    formName: "NOM",
+    formEmail: "E-MAIL",
+    formPhone: "TÉLÉPHONE",
+    formMessage: "MESSAGE",
+    formSubmit: "Envoyer le message",
+    formSuccess: "Message reçu. Merci — nous vous recontactons.",
+    formError: "L'envoi a échoué. Réessayez ou écrivez à info@bratas.eu.",
   },
   footer: {
     rights: "© 2026 UAB Bratas",
@@ -207,11 +214,11 @@ export const fr: Dictionary = {
       },
       {
         heading: "Rôle de ce site",
-        body: "Ce site présente l'entreprise, l'entrepôt, un formulaire de gros et des liens vers les catalogues RRR.lt, Ovoko et eBay. Il n'héberge ni paiement, ni comptes, ni traceurs publicitaires.",
+        body: "Ce site présente l'entreprise, l'entrepôt, un formulaire de contact, un formulaire de gros et des liens vers les catalogues RRR.lt, Ovoko et eBay. Il n'héberge ni paiement, ni comptes, ni traceurs publicitaires.",
       },
       {
         heading: "Données traitées",
-        body: "L'hébergeur (Vercel) traite des journaux techniques (adresse IP, navigateur, URL) nécessaires à la fourniture et à la sécurité du site. Les demandes de gros passent par FormSubmit.co, puis sont livrées par e-mail pour permettre une réponse. Aucun cookie analytique ni pixel publicitaire n'est utilisé.",
+        body: "L'hébergeur (Vercel) traite des journaux techniques (adresse IP, navigateur, URL) nécessaires à la fourniture et à la sécurité du site. Les messages de contact et les demandes de gros sont envoyés par e-mail depuis ce site pour permettre une réponse. Aucun cookie analytique ni pixel publicitaire n'est utilisé.",
       },
       {
         heading: "Carte (Google Maps)",
@@ -223,7 +230,7 @@ export const fr: Dictionary = {
       },
       {
         heading: "Base légale et conservation",
-        body: "Les journaux d'hébergement sont traités pour l'intérêt légitime d'exploiter et de sécuriser le site. Les demandes de gros sont traitées en vue d'un contrat ou pour l'intérêt légitime de répondre, et conservées le temps nécessaire à la réponse et aux obligations légales.",
+        body: "Les journaux d'hébergement sont traités pour l'intérêt légitime d'exploiter et de sécuriser le site. Les messages de contact et les demandes de gros sont traités en vue d'un contrat ou pour l'intérêt légitime de répondre, et conservés le temps nécessaire à la réponse et aux obligations légales.",
       },
       {
         heading: "Vos droits",

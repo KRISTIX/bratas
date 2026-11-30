@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Appear } from "@/components/appear";
 import { BrandText, LockedLines, TwoLines } from "@/components/copy";
 import { AwardShowcase } from "@/components/award-seal";
+import { ContactForm } from "@/components/contact-form";
 import { ContactMap } from "@/components/contact-map";
 import { Header } from "@/components/header";
 import { HeroGallery } from "@/components/hero-gallery";
@@ -388,6 +389,7 @@ export default async function Home({
         <section id="wholesale" className="scroll-mt-28 px-3 pt-4 md:px-5">
           <Appear className="mx-auto max-w-6xl">
             <WholesaleSection
+              locale={lang}
               eyebrow={dict.wholesale.eyebrow}
               title={dict.wholesale.title}
               lead={dict.wholesale.lead}
@@ -479,6 +481,16 @@ export default async function Home({
                     </dd>
                   </div>
                 </dl>
+                <ContactForm
+                  locale={lang}
+                  nameLabel={dict.contact.formName}
+                  emailLabel={dict.contact.formEmail}
+                  phoneLabel={dict.contact.formPhone}
+                  messageLabel={dict.contact.formMessage}
+                  submitLabel={dict.contact.formSubmit}
+                  successMessage={dict.contact.formSuccess}
+                  errorMessage={dict.contact.formError}
+                />
               </div>
               <ContactMap
                 title={dict.contact.mapTitle}

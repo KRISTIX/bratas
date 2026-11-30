@@ -6,11 +6,11 @@ const contentSecurityPolicy = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://*.google.com https://*.gstatic.com https://*.googleapis.com",
   "font-src 'self'",
-  "connect-src 'self' https://formsubmit.co",
+  "connect-src 'self'",
   "frame-src https://www.google.com https://maps.google.com",
   "object-src 'none'",
   "base-uri 'self'",
-  "form-action 'self' https://formsubmit.co mailto:",
+  "form-action 'self' mailto:",
   "frame-ancestors 'none'",
   "upgrade-insecure-requests",
 ].join("; ");

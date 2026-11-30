@@ -7,10 +7,6 @@ import { cn } from "@/lib/utils";
 const MIN = 14_000;
 const MAX = 16_000;
 
-function randomInRange() {
-  return Math.floor(MIN + Math.random() * (MAX - MIN + 1));
-}
-
 /** Random delay between 5 and 8 seconds (inclusive of 5s, exclusive of 9s). */
 function nextDelay() {
   return 5000 + Math.floor(Math.random() * 3001);
@@ -39,7 +35,6 @@ export function StockCounter({
     let seedId = 0;
 
     seedId = window.setTimeout(() => {
-      setCount(randomInRange());
       if (reduce) return;
 
       const tick = () => {

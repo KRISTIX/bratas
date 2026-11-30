@@ -19,6 +19,7 @@ type VolumeOption = { value: string; label: string };
 type PartOption = { id: string; name: string };
 
 export function WholesaleSection({
+  locale,
   eyebrow,
   title,
   lead,
@@ -28,6 +29,7 @@ export function WholesaleSection({
   closeLabel,
   form,
 }: {
+  locale: string;
   eyebrow: string;
   title: string;
   lead: string;
@@ -118,7 +120,7 @@ export function WholesaleSection({
             </DialogClose>
           </div>
           <div className="flex-1 overflow-y-auto px-5 py-5 sm:px-6 sm:py-6">
-            <WholesaleForm {...form} />
+            <WholesaleForm locale={locale} {...form} />
           </div>
         </DialogContent>
       </Dialog>

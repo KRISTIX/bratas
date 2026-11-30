@@ -187,6 +187,13 @@ export const lt: Dictionary = {
     hoursShort: "I–V, 07:00–16:00 (EET/EEST)",
     mapTitle: "UAB Bratas vieta žemėlapyje",
     mapOpen: "Atidaryti Google Maps",
+    formName: "VARDAS",
+    formEmail: "EL. PAŠTAS",
+    formPhone: "TELEFONAS",
+    formMessage: "ŽINUTĖ",
+    formSubmit: "Siųsti žinutę",
+    formSuccess: "Žinutė gauta. Ačiū, greitai susisieksime.",
+    formError: "Siuntimas nepavyko. Bandykite dar kartą arba rašykite info@bratas.eu.",
   },
   footer: {
     rights: "© 2026 UAB Bratas",
@@ -206,11 +213,11 @@ export const lt: Dictionary = {
       },
       {
         heading: "Ką daro ši svetainė",
-        body: "Svetainė pristato įmonę, sandėlio vietą, didmenos paraiškos formą ir nuorodas į katalogus RRR.lt, Ovoko ir eBay. Čia nėra apmokėjimo, paskyrų ar reklamos sekiklių.",
+        body: "Svetainė pristato įmonę, sandėlio vietą, kontaktų formą, didmenos paraiškos formą ir nuorodas į katalogus RRR.lt, Ovoko ir eBay. Čia nėra apmokėjimo, paskyrų ar reklamos sekiklių.",
       },
       {
         heading: "Kokius duomenis tvarkome",
-        body: "Talpinimo paslaugų teikėjas Vercel tvarko techninius žurnalus (IP adresą, naršyklę, užklausos URL), reikalingus svetainei veikti ir saugoti. Didmenos paraiškos pirmiausia perduodamos per FormSubmit.co, o tada pristatomos el. paštu, kad galėtume atsakyti. Analitinių slapukų ir reklamos pikselių nenaudojame.",
+        body: "Talpinimo paslaugų teikėjas Vercel tvarko techninius žurnalus (IP adresą, naršyklę, užklausos URL), reikalingus svetainei veikti ir saugoti. Kontaktų žinutės ir didmenos paraiškos išsiunčiamos el. paštu, kad galėtume atsakyti. Analitinių slapukų ir reklamos pikselių nenaudojame.",
       },
       {
         heading: "Žemėlapis (Google Maps)",
@@ -222,7 +229,7 @@ export const lt: Dictionary = {
       },
       {
         heading: "Teisinis pagrindas ir saugojimas",
-        body: "Talpinimo žurnalai tvarkomi teisėto intereso pagrindu, kad svetainė veiktų ir būtų saugi. Didmenos paraiškas tvarkome siekdami sudaryti sutartį arba dėl teisėto intereso atsakyti į užklausą. Duomenys saugomi tiek, kiek reikia atsakyti ir vykdyti teisines prievoles.",
+        body: "Talpinimo žurnalai tvarkomi teisėto intereso pagrindu, kad svetainė veiktų ir būtų saugi. Kontaktų žinutes ir didmenos paraiškas tvarkome siekdami sudaryti sutartį arba dėl teisėto intereso atsakyti į užklausą. Duomenys saugomi tiek, kiek reikia atsakyti ir vykdyti teisines prievoles.",
       },
       {
         heading: "Jūsų teisės",
