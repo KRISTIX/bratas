@@ -5,8 +5,18 @@ export const phoneHref = "tel:+37068749115";
 export const contactEmail = "info@bratas.eu";
 export const contactEmailHref = "mailto:info@bratas.eu";
 export const catalogUrl = "https://rrr.lt/pardavejas/bratas";
-export const ovokoUrl = "https://www.ovoko.com/";
 export const wholesaleEmail = "wholesale@bratas.eu";
+export const companyCode = "306008010";
+export const vatId = "LT100014759115";
+export const postalCode = "LT-39168";
+export const logoPath = "/brand/logo.png";
+
+/** Profiles that are this company, not a marketplace homepage. */
+export const organizationSameAs = [
+  catalogUrl,
+  "https://rekvizitai.vz.lt/imone/bratas/",
+  "https://www.info.lt/imones/Bratas-UAB/2460972",
+] as const;
 
 /** Hero photograph (warehouse bumper aisle). */
 export const heroImage = "/photos/hero-aisle.jpg";

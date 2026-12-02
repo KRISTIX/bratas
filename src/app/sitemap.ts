@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${site}/${locale}${page}`,
       lastModified: new Date("2026-11-10"),
       changeFrequency: "monthly" as const,
-      priority: page === "" ? (locale === "en" ? 1 : 0.8) : 0.3,
+      priority: page === "" ? (locale === "en" || locale === "lt" ? 1 : 0.8) : 0.3,
       alternates: {
         languages: Object.fromEntries(
           Object.entries(languages).map(([key, value]) => [

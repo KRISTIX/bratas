@@ -2,9 +2,9 @@ import type { Dictionary } from "@/lib/dictionaries/types";
 
 export const fr: Dictionary = {
   meta: {
-    title: "UAB Bratas — pièces auto d'occasion du Royaume-Uni",
+    title: "Bratas — pièces Mercedes-Benz d'occasion",
     description:
-      "UAB Bratas importe, stocke et vend des pièces auto d'occasion du Royaume-Uni. Catalogue sur RRR.lt, Ovoko et eBay. Strongest in Lithuania 2025–2026. Entreprise TOP 2026. Lituanie.",
+      "Bratas (UAB Bratas) importe, stocke et vend des pièces auto d'occasion du Royaume-Uni. Catalogue sur RRR.lt, Ovoko et eBay. Strongest in Lithuania 2025–2026. Entreprise TOP 2026. Lituanie.",
     imageAlt: "Entrepôt UAB Bratas : pare-chocs sur des étagères en bois",
   },
   skip: "Aller au contenu",

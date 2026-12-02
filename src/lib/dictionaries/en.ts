@@ -2,9 +2,9 @@ import type { Dictionary } from "@/lib/dictionaries/types";
 
 export const en: Dictionary = {
   meta: {
-    title: "UAB Bratas — used car parts from the United Kingdom",
+    title: "Bratas — used Mercedes-Benz parts",
     description:
-      "UAB Bratas imports, warehouses and sells used car parts from the United Kingdom. Catalogue on RRR.lt, Ovoko and eBay. Strongest in Lithuania 2025–2026. Top Company 2026. Lithuania.",
+      "Bratas (UAB Bratas) imports, warehouses and sells used car parts from the United Kingdom. Catalogue on RRR.lt, Ovoko and eBay. Strongest in Lithuania 2025–2026. Top Company 2026. Lithuania.",
     imageAlt: "UAB Bratas warehouse: car bumpers on wooden shelves",
   },
   skip: "Skip to content",

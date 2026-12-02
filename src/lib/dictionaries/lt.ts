@@ -2,9 +2,9 @@ import type { Dictionary } from "@/lib/dictionaries/types";
 
 export const lt: Dictionary = {
   meta: {
-    title: "UAB Bratas: naudotos dalys iš Jungtinės Karalystės",
+    title: "Bratas — naudotos Mercedes-Benz dalys",
     description:
-      "UAB Bratas įveža, sandėliuoja ir parduoda naudotas automobilių dalis iš Jungtinės Karalystės. Katalogas RRR.lt, Ovoko ir eBay. Stipriausi Lietuvoje 2025–2026. TOP Įmonė 2026. Lietuva.",
+      "Bratas (UAB Bratas) įveža, sandėliuoja ir parduoda naudotas automobilių dalis iš Jungtinės Karalystės. Katalogas RRR.lt, Ovoko ir eBay. Stipriausi Lietuvoje 2025–2026. TOP Įmonė 2026. Lietuva.",
     imageAlt: "UAB Bratas sandėlis: bamperiai medinėse lentynose",
   },
   skip: "Pereiti prie turinio",
