@@ -38,6 +38,14 @@ export async function generateMetadata({
 
   return {
     metadataBase: new URL(getSiteUrl()),
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "48x48" },
+        { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+        { url: "/favicon-192x192.png", sizes: "192x192", type: "image/png" },
+      ],
+      apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
+    },
     title: dict.meta.title,
     description: dict.meta.description,
     alternates: {

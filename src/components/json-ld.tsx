@@ -24,6 +24,7 @@ export function JsonLd({
     description,
     inLanguage: lang,
     image: `${getSiteUrl()}${heroImage}`,
+    logo: `${getSiteUrl()}/favicon-192x192.png`,
     telephone: phoneHref.replace("tel:", ""),
     email: contactEmail,
     currenciesAccepted: "EUR",
