@@ -63,7 +63,20 @@ export async function generateMetadata({
       type: "website",
       siteName: "UAB Bratas",
       url: `/${lang}`,
-      images: [{ url: "/opengraph-image.jpg", alt: dict.meta.imageAlt }],
+      images: [
+        {
+          url: "/opengraph-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: dict.meta.imageAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: dict.meta.title,
+      description: dict.meta.description,
+      images: ["/opengraph-image.jpg"],
     },
   };
 }
