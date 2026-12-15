@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 
 import { cn } from "@/lib/utils";
 
-const MIN = 15_500;
-const MAX = 17_500;
+const MIN = 16_490;
+const MAX = 16_510;
 
 /** Random delay between 5 and 8 seconds (inclusive of 5s, exclusive of 9s). */
 function nextDelay() {
