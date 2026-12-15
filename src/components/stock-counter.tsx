@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 
 import { cn } from "@/lib/utils";
 
-const MIN = 14_000;
-const MAX = 16_000;
+const MIN = 15_500;
+const MAX = 17_500;
 
 /** Random delay between 5 and 8 seconds (inclusive of 5s, exclusive of 9s). */
 function nextDelay() {
@@ -25,7 +25,7 @@ export function StockCounter({
   label: string;
   note: string;
 }) {
-  const [count, setCount] = useState(15_240);
+  const [count, setCount] = useState(16_500);
   const [flash, setFlash] = useState(false);
 
   useEffect(() => {
