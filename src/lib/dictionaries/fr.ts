@@ -4,7 +4,7 @@ export const fr: Dictionary = {
   meta: {
     title: "Bratas — pièces Mercedes-Benz d'occasion",
     description:
-      "Bratas (UAB Bratas) importe, stocke et vend des pièces auto d'occasion du Royaume-Uni. Catalogue sur RRR.lt, Ovoko et eBay. Strongest in Lithuania 2025–2026. Entreprise TOP 2026. Lituanie.",
+      "Bratas (UAB Bratas) importe, stocke et vend des pièces auto d'occasion. Catalogue sur RRR.lt, Ovoko et eBay. Strongest in Lithuania 2025–2026. Entreprise TOP 2026. Lituanie.",
     imageAlt: "Entrepôt UAB Bratas : pare-chocs sur des étagères en bois",
   },
   skip: "Aller au contenu",
@@ -23,8 +23,8 @@ export const fr: Dictionary = {
   },
   hero: {
     eyebrow: "BRATAS · EUROPE",
-    title: "Pièces\nMercedes-Benz\nd'occasion de qualité,\ndu Royaume-Uni.",
-    lead: "Nous sommes spécialisés dans les pièces Mercedes-Benz d'occasion de qualité provenant du Royaume-Uni, avec un large choix pour d'autres marques. Stockées en Lituanie et vendues dans toute l'Europe via RRR.lt, Ovoko et eBay.",
+    title: "Pièces\nMercedes-Benz\nd'occasion de qualité.",
+    lead: "Nous sommes spécialisés dans les pièces Mercedes-Benz d'occasion de qualité, avec un large choix pour d'autres marques. Stockées en Lituanie et vendues dans toute l'Europe via RRR.lt, Ovoko et eBay.",
     trust: ["Qualité\ncontrôlée", "Expédition\nrapide", "Livraison\nen Europe"],
     catalog: "Ouvrir le catalogue",
     call: "Appeler",
@@ -37,12 +37,12 @@ export const fr: Dictionary = {
   operation: {
     eyebrow: "ACTIVITÉ",
     title: "Importation, entrepôt, expédition.",
-    lead: "Les pièces sont achetées au Royaume-Uni, tenues en entrepôt en Lituanie et vendues via RRR.lt, Ovoko et eBay.",
+    lead: "Les pièces sont importées, tenues en entrepôt en Lituanie et vendues via RRR.lt, Ovoko et eBay.",
   },
   services: [
     {
-      title: "Import du Royaume-Uni",
-      text: "Les pièces de rechange sont achetées au Royaume-Uni et livrées à l'entrepôt en Lituanie.",
+      title: "Importation",
+      text: "Les pièces de rechange sont importées et livrées à l'entrepôt en Lituanie.",
       alt: "Chariot élévateur soulevant un moteur automobile devant l'entrepôt",
     },
     {
