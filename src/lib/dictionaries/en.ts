@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: "Bratas — used Mercedes-Benz parts",
     description:
-      "Bratas (UAB Bratas) imports, warehouses and sells used car parts from the United Kingdom. Catalogue on RRR.lt, Ovoko and eBay. Strongest in Lithuania 2025–2026. Top Company 2026. Lithuania.",
+      "Bratas (UAB Bratas) imports, warehouses and sells used car parts. Catalogue on RRR.lt, Ovoko and eBay. Strongest in Lithuania 2025–2026. Top Company 2026. Lithuania.",
     imageAlt: "UAB Bratas warehouse: car bumpers on wooden shelves",
   },
   skip: "Skip to content",
@@ -23,8 +23,8 @@ export const en: Dictionary = {
   },
   hero: {
     eyebrow: "BRATAS · EUROPE",
-    title: "Quality Used\nMercedes-Benz\nParts from\nthe UK.",
-    lead: "We specialise in quality used Mercedes-Benz parts from the UK, with a wide range of other makes. Warehoused in Lithuania and sold across Europe via RRR.lt, Ovoko and eBay.",
+    title: "Quality Used\nMercedes-Benz\nParts.",
+    lead: "We specialise in quality used Mercedes-Benz parts, with a wide range of other makes. Warehoused in Lithuania and sold across Europe via RRR.lt, Ovoko and eBay.",
     trust: ["Quality\nchecked", "Fast\ndispatch", "Europe-wide\ndelivery"],
     catalog: "Open catalogue",
     call: "Call",
@@ -37,12 +37,12 @@ export const en: Dictionary = {
   operation: {
     eyebrow: "OPERATIONS",
     title: "Import, warehouse, dispatch.",
-    lead: "Parts are bought in the United Kingdom, held in the Lithuania warehouse, and sold through RRR.lt, Ovoko and eBay.",
+    lead: "Parts are sourced, held in the Lithuania warehouse, and sold through RRR.lt, Ovoko and eBay.",
   },
   services: [
     {
-      title: "Import from the UK",
-      text: "Spare parts are purchased in the United Kingdom and delivered to the Lithuania warehouse.",
+      title: "Import",
+      text: "Spare parts are sourced and delivered to the Lithuania warehouse.",
       alt: "Forklift lifting a car engine outside the warehouse",
     },
     {

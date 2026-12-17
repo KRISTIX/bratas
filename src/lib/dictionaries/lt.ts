@@ -4,7 +4,7 @@ export const lt: Dictionary = {
   meta: {
     title: "Bratas — naudotos Mercedes-Benz dalys",
     description:
-      "Bratas (UAB Bratas) įveža, sandėliuoja ir parduoda naudotas automobilių dalis iš Jungtinės Karalystės. Katalogas RRR.lt, Ovoko ir eBay. Stipriausi Lietuvoje 2025–2026. TOP Įmonė 2026. Lietuva.",
+      "Bratas (UAB Bratas) įveža, sandėliuoja ir parduoda naudotas automobilių dalis. Katalogas RRR.lt, Ovoko ir eBay. Stipriausi Lietuvoje 2025–2026. TOP Įmonė 2026. Lietuva.",
     imageAlt: "UAB Bratas sandėlis: bamperiai medinėse lentynose",
   },
   skip: "Pereiti prie turinio",
@@ -23,9 +23,8 @@ export const lt: Dictionary = {
   },
   hero: {
     eyebrow: "BRATAS · EUROPA",
-    title:
-      "Kokybiškos naudotos\nMercedes-Benz\ndalys iš\nJungtinės Karalystės.",
-    lead: "Specializuojamės kokybiškomis naudotomis Mercedes-Benz dalimis iš Jungtinės Karalystės ir turime platų kitų markių asortimentą. Sandėliuojame Lietuvoje, parduodame visoje Europoje per RRR.lt, Ovoko ir eBay.",
+    title: "Kokybiškos naudotos\nMercedes-Benz\ndalys.",
+    lead: "Specializuojamės kokybiškomis naudotomis Mercedes-Benz dalimis ir turime platų kitų markių asortimentą. Sandėliuojame Lietuvoje, parduodame visoje Europoje per RRR.lt, Ovoko ir eBay.",
     trust: ["Patikrinta\nkokybė", "Greitas\nsiuntimas", "Pristatymas\nEuropoje"],
     catalog: "Atidaryti katalogą",
     call: "Skambinti",
@@ -38,12 +37,12 @@ export const lt: Dictionary = {
   operation: {
     eyebrow: "VEIKLA",
     title: "Įvežimas, sandėlis, siuntimas.",
-    lead: "Dalys perkamos Jungtinėje Karalystėje, laikomos sandėlyje Lietuvoje ir parduodamos per RRR.lt, Ovoko ir eBay.",
+    lead: "Dalys įvežamos, laikomos sandėlyje Lietuvoje ir parduodamos per RRR.lt, Ovoko ir eBay.",
   },
   services: [
     {
-      title: "Įvežimas iš JK",
-      text: "Atsarginės dalys perkamos Jungtinėje Karalystėje ir pristatomos į sandėlį Lietuvoje.",
+      title: "Įvežimas",
+      text: "Atsarginės dalys įvežamos ir pristatomos į sandėlį Lietuvoje.",
       alt: "Krautuvas kelia automobilio variklį prie sandėlio",
     },
     {
